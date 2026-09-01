@@ -1,0 +1,5 @@
+seed,original_task1_accuracy,probe_task1_accuracy,probe_chance,verdict
+42,0.0,0.9990543735224586,0.5,H2
+123,0.0,0.9995271867612293,0.5,H2
+456,0.0,0.9995271867612293,0.5,H2
+mean,0.0,0.9993695823483058,0.5,
