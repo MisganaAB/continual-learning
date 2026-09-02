@@ -1,0 +1,16 @@
+condition,seed,after_task,tested_task,accuracy
+ewc_lambda_400,456,1,1,0.9995
+ewc_lambda_400,456,2,1,0.0
+ewc_lambda_400,456,2,2,0.9789
+ewc_lambda_400,456,3,1,0.0
+ewc_lambda_400,456,3,2,0.0049
+ewc_lambda_400,456,3,3,0.9936
+ewc_lambda_400,456,4,1,0.0
+ewc_lambda_400,456,4,2,0.0
+ewc_lambda_400,456,4,3,0.0075
+ewc_lambda_400,456,4,4,0.996
+ewc_lambda_400,456,5,1,0.0
+ewc_lambda_400,456,5,2,0.0
+ewc_lambda_400,456,5,3,0.0
+ewc_lambda_400,456,5,4,0.0005
+ewc_lambda_400,456,5,5,0.9778
